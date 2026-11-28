@@ -1,0 +1,238 @@
+
+.equipment-page {
+  width: 100%;
+  background: #fff;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #303030;
+}
+
+/* Hero */
+.equipment-hero {
+  min-height: 190px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 30px 6%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(24, 48, 110, 0.96),
+      rgba(26, 49, 111, 0.384)
+    ),
+    url("../assets/Images/Equipments.jpg")
+    center/cover no-repeat;
+}
+
+.equipment-hero-content {
+  max-width: 550px;
+  color: white;
+  }
+
+.equipment-hero h1 {
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.equipment-hero p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 500px;
+}
+
+/* Inventory */
+.equipment-inventory {
+  padding: 35px 15px 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.equipment-heading {
+  text-align: center;
+  max-width: 600px;
+  margin-bottom: 28px;
+}
+
+.equipment-heading h2 {
+  color: #1858ed;
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.equipment-heading p {
+  font-size: 11px;
+  color: #777;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Table */
+.equipment-table-wrapper {
+  width: 100%;
+  max-width: 850px;
+  overflow-x: auto;
+  border-radius: 5px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.equipment-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.equipment-table thead {
+  background: #1959f5;
+  color: white;
+}
+
+.equipment-table th {
+  padding: 13px 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.equipment-table th:first-child,
+.equipment-table td:first-child {
+  width: 65px;
+  text-align: center;
+}
+
+.equipment-table th:last-child,
+.equipment-table td:last-child {
+  width: 110px;
+  text-align: right;
+}
+
+.equipment-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e8edf4;
+  color: #404040;
+}
+
+.equipment-table tbody tr:nth-child(even) {
+  background: #f5f8fc;
+}
+
+.equipment-table tbody tr:hover {
+  background: #edf3ff;
+}
+
+.equipment-table td:last-child {
+  color: #1556ed;
+  font-weight: 600;
+}
+
+.equipment-row-icon {
+  display: inline-flex;
+  vertical-align: middle;
+  color: #4285ee;
+  margin-right: 12px;
+}
+
+/* Bottom Features */
+.equipment-features {
+  background: #f7f8fa;
+  padding: 35px 15px;
+}
+
+.equipment-feature-container {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.equipment-feature-card {
+  background: #fff;
+  border: 1px solid #e9edf3;
+  border-radius: 8px;
+  text-align: center;
+  padding: 22px 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  transition: 0.3s ease;
+}
+
+.equipment-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.equipment-feature-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e7f0ff;
+  color: #2464f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+
+.equipment-feature-card h3 {
+  font-size: 12px;
+  margin: 0 0 8px;
+  color: #333;
+}
+
+.equipment-feature-card p {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #777;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .equipment-hero {
+    min-height: 160px;
+  }
+
+  .equipment-hero h1 {
+    font-size: 19px;
+  }
+
+  .equipment-table {
+    font-size: 10px;
+  }
+
+  .equipment-table td {
+    padding: 9px 8px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .equipment-hero {
+    min-height: 150px;
+    padding: 25px 20px;
+  }
+
+  .equipment-hero h1 {
+    font-size: 18px;
+  }
+
+  .equipment-hero p {
+    font-size: 11px;
+  }
+
+  .equipment-inventory {
+    padding: 28px 10px;
+  }
+
+  .equipment-table {
+    min-width: 430px;
+    font-size: 10px;
+  }
+
+  .equipment-feature-container {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+  }
+}

@@ -1,0 +1,335 @@
+
+.services-page {
+  width: 100%;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #fff;
+  background: #fff;
+}
+
+/* Hero Banner */
+.services-hero {
+  width: 100%;
+  min-height: 195px;
+
+  display: flex;
+  align-items: center;
+  padding: 30px 5%;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(21, 47, 112, 0.91),
+      rgba(20, 46, 108, 0.78)
+    ),
+    url("../assets/Images/Services.jpg")
+    center/cover no-repeat;
+}
+
+.services-hero-content {
+  max-width: 550px;
+}
+
+.services-hero h1 {
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.services-hero p {
+  max-width: 450px;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Services Section */
+.services-offerings {
+  padding: 35px 5% 40px;
+  background: #fff;
+}
+
+.services-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+.services-heading h2 {
+  color: #205af5;
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.services-heading p {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Cards Grid */
+.services-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Individual Service Card */
+.service-card {
+  min-height: 270px;
+  position: relative;
+
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 8px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+}
+
+.service-card-content {
+  width: 100%;
+  height: 100%;
+  min-height: 270px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px 17px;
+}
+
+.service-title-row h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 9px;
+  color: #fff;
+}
+
+.service-description {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #f3f3f3;
+  min-height: 38px;
+  margin: 0;
+}
+
+.service-card-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.4);
+  margin: 13px 0;
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+
+  font-size: 9px;
+  line-height: 1.6;
+  margin-bottom: 7px;
+  color: #fff;
+}
+
+.service-card li svg {
+  flex-shrink: 0;
+  color: #3981ff;
+  margin-top: 2px;
+}
+
+/* Advantages Section */
+.services-advantages {
+  width: 100%;
+  background: #1959f5;
+
+  padding: 35px 5% 40px;
+  text-align: center;
+}
+
+.services-advantages h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 25px;
+}
+
+.advantages-grid {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.advantage-card {
+  padding: 17px 12px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.12);
+  transition: background 0.3s ease;
+}
+
+.advantage-card:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+.advantage-card h3 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 9px;
+}
+
+.advantage-card p {
+  font-size: 9px;
+  line-height: 1.6;
+  color: #e9efff;
+  margin: 0;
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+  .services-hero {
+    min-height: 230px;
+  }
+
+  .services-hero h1 {
+    font-size: 27px;
+  }
+
+  .services-grid {
+    gap: 22px;
+  }
+
+  .service-card,
+  .service-card-content {
+    min-height: 300px;
+  }
+
+  .service-card-content {
+    padding: 24px 20px;
+  }
+
+  .service-title-row h3 {
+    font-size: 18px;
+  }
+
+  .service-description {
+    font-size: 12px;
+  }
+
+  .service-card li {
+    font-size: 11px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-card,
+  .service-card-content {
+    min-height: 260px;
+  }
+
+  .services-hero {
+    min-height: 170px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .services-hero {
+    min-height: 155px;
+    padding: 25px 20px;
+  }
+
+  .services-hero h1 {
+    font-size: 19px;
+  }
+
+  .services-hero p {
+    font-size: 11px;
+  }
+
+  .services-offerings {
+    padding: 28px 15px;
+  }
+
+  .services-heading h2 {
+    font-size: 17px;
+  }
+
+  .services-heading p {
+    font-size: 10px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .service-card,
+  .service-card-content {
+    min-height: 250px;
+  }
+
+  .service-card-content {
+    padding: 20px;
+  }
+
+  .service-title-row h3 {
+    font-size: 16px;
+  }
+
+  .service-description {
+    font-size: 11px;
+  }
+
+  .service-card li {
+    font-size: 10px;
+  }
+
+  .services-advantages {
+    padding: 30px 18px;
+  }
+
+  .advantages-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+  }
+
+  .advantage-card {
+    padding: 18px;
+  }
+
+  .advantage-card h3 {
+    font-size: 13px;
+  }
+
+  .advantage-card p {
+    font-size: 10px;
+  }
+}
