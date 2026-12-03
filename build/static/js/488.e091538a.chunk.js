@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfrontend)?globalThis.webpackChunkfrontend:globalThis.webpackChunkfrontend=[]).push([[488],{488(){new Set,new WeakMap}}]);
+//# sourceMappingURL=488.e091538a.chunk.js.map
