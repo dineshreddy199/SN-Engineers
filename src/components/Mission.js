@@ -2,7 +2,7 @@
 import React from "react";
 import "../styles/Mission.css";
 // import missionBuliding from "../assets/mission-building.png";
-import missionBuliding from "../assets/Images/Mission.jpg";
+import missionBuliding from "../asserts/Images/Mission.jpg";
 
 const goals = [
   "Deliver high quality, cost effective works on schedule",

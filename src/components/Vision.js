@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 import "../styles/Vision.css";
-import visionImage from "../assets/Images/Vision.jpg";
+import visionImage from "../asserts/Images/Vision.jpg";
 
 const aspirations = [
   {

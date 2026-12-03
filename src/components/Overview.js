@@ -1,7 +1,7 @@
 import "../styles/Overview.css";
-// import hero from "../assets/NTR_Banner.jpg";
-import md from "../assets/NTR_profilePic.jpg";
-import hero from "../assets/Images/OverView.jpg";
+import hero from "../asserts/Images/OverView.jpg";
+import md from "../asserts/NTR_profilePic.jpg";
+// import hero from "../assets/Images/OverView.jpg";
 import { FaBullseye, FaAward, FaShieldAlt } from "react-icons/fa";
 
 export default function Overview() {

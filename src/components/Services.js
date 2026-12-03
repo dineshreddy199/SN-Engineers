@@ -12,19 +12,19 @@ import {
 
 import "../styles/Services.css";
 
-// import pheImage from "../assets/phe.jpg";
-// import fireImage from "../assets/fire-fighting.jpg";
-// import turnkeyImage from "../assets/turnkey.jpg";
-// import projectImage from "../assets/project-management.jpg";
-// import maintenanceImage from "../assets/maintenance.jpg";
-// import premisesImage from "../assets/premises.jpg";
+// import pheImage from "../asserts/phe.jpg";
+// import fireImage from "../asserts/fire-fighting.jpg";
+// import turnkeyImage from "../asserts/turnkey.jpg";
+// import projectImage from "../asserts/project-management.jpg";
+// import maintenanceImage from "../asserts/maintenance.jpg";
+// import premisesImage from "../asserts/premises.jpg";
 
-import pheImage from "../assets/Images/PlumbingHealthEngineering.jpg";
-import fireImage from "../assets/Images/FireFightingSystems.jpg";
-import turnkeyImage from "../assets/Images/TurnketContract.jpg";
-import projectImage from "../assets/Images/Management.jpg";
-import maintenanceImage from "../assets/Images/Maintenance.jpg";
-import premisesImage from "../assets/Images/PremisesWeServe.jpg";
+import pheImage from "../asserts/Images/PlumbingHealthEngineering.jpg";
+import fireImage from "../asserts/Images/FireFightingSystems.jpg";
+import turnkeyImage from "../asserts/Images/TurnketContract.jpg";
+import projectImage from "../asserts/Images/Management.jpg";
+import maintenanceImage from "../asserts/Images/Maintenance.jpg";
+import premisesImage from "../asserts/Images/PremisesWeServe.jpg";
 const services = [
   {
     title: "Public Health Engineering (PHE)",

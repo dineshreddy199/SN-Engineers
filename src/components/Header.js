@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "../styles/Header.css";
-import SNE_Logo from "../assets/projects/SNE_Logo.jpg"
+import SNE_Logo from "../asserts/projects/SNE_Logo.jpg"
 
 import {
   FaBars,

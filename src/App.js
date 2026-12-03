@@ -41,10 +41,10 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from './components/Footer';
 
-import Overview from "./components/Overview";
+import Overview from "./components/Overview.js";
 import Mission from "./components/Mission";
 import Vision from "./components/Vision";
-import Services from "./components/Services";
+import Services from "./components/Services.js";
 import Equipment from "./components/Equipment";
 import WorkForcePage from "./components/WorkForcePage";
 import CompletedProjects from "./components/CompletedProjects";

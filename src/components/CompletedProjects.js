@@ -13,32 +13,32 @@ import {
 
 import "../styles/CompletedProjects.css";
 /* Images of Every Project */
-    import LancoHills from "../assets/projects/Lanco Hills_Hyderabad.jpg";
-    import mantriCelestia from "../assets/projects/Mantri Celestia_Hyderabad.jpg";
-    import indianBulls from "../assets/projects/Indian Bulls_Hyderabad.jpg";
-    import amarRaja from "../assets/projects/AmarRajaIndustrial_Hyderabad.jpg"
-    import ibisHotel from "../assets/projects/IBIS Hotel_Hyderabad.jpg"
-    import babukhanLakeFront from "../assets/projects/Babukhan Lake Front - Hyderabad.jpg"
-    import babukhanSolitaire from "../assets/projects/Babukhan Solitaire - Hyderabad.jpg"
-    import brigade from "../assets/projects/Brigade - Hyderabad.jpg"
-    import jayabheriOrange from "../assets/projects/Jayabheri Orange Tower - Hyderabad.jpg"
-    import amarRajaGirlsHostel from "../assets/projects/Amar Raja Girls Hostel - Tirupathi.jpg"
-    import kerry from "../assets/projects/Kerry - Bangalore.jpg"
-    import iitCollege from "../assets/projects/IIT College - Tirupathi.jpg"
-    import bitsPilani from "../assets/projects/BITS Pilani Campus - Hyderabad.jpg"
-    import myHomeTwitza from "../assets/projects/My Home Twitza - Hyderabad.jpg"
-    import amarRajaGuru from "../assets/projects/Amar Raja Guru Trinity - Tirupathi.jpg"
-    import sunshineHospital from "../assets/projects/SUNSHINE HOSPITAL - Hyderabad.jpg"
-    import myHomeBhooja from "../assets/projects/My Home Bhooja - Hyderabad.jpg"
-    import myHomeHyma from "../assets/projects/My Home Hyma - Hyderabad.jpg"
-    import gowraFountainhead from "../assets/projects/Gowra Fountainhead - Hyderabad.jpg"
-    import amarRajaInfra from "../assets/projects/Amar Raja Infra Pvt Ltd - Tirupathi.jpg"
-    // import amarRajaInfra from "../assets/projects/"
-    import amarRajaGrowth from "../assets/projects/Amar Raja Growth Corridor - Chittoor.jpg"
-    import yashodaHospital from "../assets/projects/Yashoda Hospital - Hitec City.jpg"
-    import rainbowHospital from "../assets/projects/Rainbow Hospital - Himayat Nagar.jpg"
+    import LancoHills from "../asserts/projects/Lanco Hills_Hyderabad.jpg";
+    import mantriCelestia from "../asserts/projects/Mantri Celestia_Hyderabad.jpg";
+    import indianBulls from "../asserts/projects/Indian Bulls_Hyderabad.jpg";
+    import amarRaja from "../asserts/projects/AmarRajaIndustrial_Hyderabad.jpg"
+    import ibisHotel from "../asserts/projects/IBIS Hotel_Hyderabad.jpg"
+    import babukhanLakeFront from "../asserts/projects/Babukhan Lake Front - Hyderabad.jpg"
+    import babukhanSolitaire from "../asserts/projects/Babukhan Solitaire - Hyderabad.jpg"
+    import brigade from "../asserts/projects/Brigade - Hyderabad.jpg"
+    import jayabheriOrange from "../asserts/projects/Jayabheri Orange Tower - Hyderabad.jpg"
+    import amarRajaGirlsHostel from "../asserts/projects/Amar Raja Girls Hostel - Tirupathi.jpg"
+    import kerry from "../asserts/projects/Kerry - Bangalore.jpg"
+    import iitCollege from "../asserts/projects/IIT College - Tirupathi.jpg"
+    import bitsPilani from "../asserts/projects/BITS Pilani Campus - Hyderabad.jpg"
+    import myHomeTwitza from "../asserts/projects/My Home Twitza - Hyderabad.jpg"
+    import amarRajaGuru from "../asserts/projects/Amar Raja Guru Trinity - Tirupathi.jpg"
+    import sunshineHospital from "../asserts/projects/SUNSHINE HOSPITAL - Hyderabad.jpg"
+    import myHomeBhooja from "../asserts/projects/My Home Bhooja - Hyderabad.jpg"
+    import myHomeHyma from "../asserts/projects/My Home Hyma - Hyderabad.jpg"
+    import gowraFountainhead from "../asserts/projects/Gowra Fountainhead - Hyderabad.jpg"
+    import amarRajaInfra from "../asserts/projects/Amar Raja Infra Pvt Ltd - Tirupathi.jpg"
+    // import amarRajaInfra from "../asserts/projects/"
+    import amarRajaGrowth from "../asserts/projects/Amar Raja Growth Corridor - Chittoor.jpg"
+    import yashodaHospital from "../asserts/projects/Yashoda Hospital - Hitec City.jpg"
+    import rainbowHospital from "../asserts/projects/Rainbow Hospital - Himayat Nagar.jpg"
 
-// import visionImage from "../assets/Images/Vision.jpg";
+// import visionImage from "../asserts/Images/Vision.jpg";
 
 
 const projects = [

@@ -5,7 +5,7 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
 } from "react-icons/fa";
-import SNE_Logo from "../assets/projects/SNE_Logo.jpg"
+import SNE_Logo from "../asserts/projects/SNE_Logo.jpg"
 
 const Footer = () => {
   return (
