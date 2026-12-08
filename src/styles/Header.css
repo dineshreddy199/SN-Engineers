@@ -42,7 +42,7 @@
 
 .logo-box{
 
-    width:55px;
+    width:108px;
     height:55px;
 
     background:#1e63ff;
@@ -52,7 +52,7 @@
     justify-content:center;
     align-items:center;
 
-    border-radius:12px;
+    border-radius:1px;
 
     font-size:24px;
 

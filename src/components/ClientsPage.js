@@ -97,20 +97,20 @@ const testimonials = [
   {
     quote:
       "SN ENGINEERS delivered exceptional quality on our project. Their attention to detail and commitment to timelines were commendable. A highly recommended MEP partner for large infrastructure projects.",
-    author: "Municipal Corporation",
-    role: "Smart City Infrastructure",
+    author: "My Home Group",
+    role: "Residential & commercial infrastructure",
   },
   {
     quote:
       "Professional team with excellent project management capabilities. The quality of workmanship is remarkable and coordination with the project team was consistently smooth.",
-    author: "Tata Marketing",
+    author: "Amar Raja Group",
     role: "Industrial Complex",
   },
   {
     quote:
       "We have worked with SN ENGINEERS on multiple projects. Their technical expertise and ability to handle complex installations made them our preferred partner.",
-    author: "Primark Industries",
-    role: "Industrial Facility",
+    author: "Rainbow Hospitals",
+    role: "Healthcare infrastructure",
   },
 ];
 

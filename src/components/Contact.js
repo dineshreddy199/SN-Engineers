@@ -5,7 +5,7 @@ const services = [
   "Plumbing Works",
   "Fire Fighting Systems",
   "Fire Protection Systems",
-  "MEP Services",
+  // "MEP Services",
   "Maintenance Services",
   "Other",
 ];
@@ -170,9 +170,9 @@ function Contact() {
                 Hyderabad, Telangana-500084
               </p>
             </div>
-
+ 
             {/* Andhra */}
-            <div className="info-card andhra-card">
+            {/* <div className="info-card andhra-card">
               <div className="info-icon location-icon purple">
                 <svg
                   viewBox="0 0 24 24"
@@ -199,9 +199,9 @@ function Contact() {
                 <br />
                 Tirupati, Andhra Pradesh
               </p>
-            </div>
+            </div> */}
 
-          </div>
+          </div> 
         </section>
 
         {/* ================= CONTACT FORM ================= */}

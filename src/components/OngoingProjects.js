@@ -4,6 +4,14 @@ import {
   // Phone, Mail, MapPin
 } from "lucide-react";
 import "../styles/OngoingProjects.css";
+import GHR_titania from"../asserts/New folder/GHR_titania.jpg";
+import The_Vue_Residences from "../asserts/New folder/Th_ Vue_Residences.jpg";
+import Dukes_Sai_Villas from "../asserts/New folder/Dukes_sai_Villas.jpg";
+import GHR_Callisto from "../asserts/New folder/GHR_Callisto.jpg";
+import Suchir_India from "../asserts/New folder/Suchir_India.jpg";
+import Rainbow_Childrens from "../asserts/New folder/RainbowChildrensHospital.jpg";
+import SLSL_Convention from "../asserts/New folder/SLSL_Convention.jpg";
+import Primark_Inspira from "../asserts/New folder/Primark_Inspira.jpg";
 
 const projects = [
   {
@@ -13,7 +21,8 @@ const projects = [
     timeline: "—",
     progress: 75,
     status: "On Track",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    image: GHR_titania,
     icon: "home",
   },
   {
@@ -23,7 +32,8 @@ const projects = [
     timeline: "—",
     progress: 45,
     status: "On Track",
-    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+    image: The_Vue_Residences,
     icon: "building",
   },
   {
@@ -33,7 +43,8 @@ const projects = [
     timeline: "2021-2024",
     progress: 90,
     status: "Nearing Completion",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    image: Dukes_Sai_Villas,
     icon: "home",
   },
   {
@@ -43,7 +54,8 @@ const projects = [
     timeline: "2024-2026",
     progress: 15,
     status: "Just Started",
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=85",
+    image: GHR_Callisto,
     icon: "home",
   },
   {
@@ -53,7 +65,8 @@ const projects = [
     timeline: "2024-2026",
     progress: null,
     status: "In Progress",
-    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=85",
+    image: Suchir_India,
     icon: "building",
   },
   {
@@ -63,7 +76,8 @@ const projects = [
     timeline: "2024-2025",
     progress: null,
     status: "In Progress",
-    image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=85",
+    image: Rainbow_Childrens,
     icon: "hospital",
   },
   {
@@ -73,7 +87,8 @@ const projects = [
     timeline: "2024-2025",
     progress: 35,
     status: "In Progress",
-    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85",
+    // image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85",
+    image: SLSL_Convention,
     icon: "landmark",
   },
   {
@@ -83,7 +98,8 @@ const projects = [
     timeline: "2024-2026",
     progress: 10,
     status: "Just Started",
-    image: "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85",
+    image: Primark_Inspira, 
+    // image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85",
     icon: "home",
   },
 ];

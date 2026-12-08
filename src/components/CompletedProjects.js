@@ -69,7 +69,7 @@ const projects = [
   {
     year: "2012-2015",
     name: "Amar Raja",
-    location: "Hyderabad",
+    location: "Tirupathi",
     value: "₹5,50,00,000",
     type: "Industrial",
     image: amarRaja

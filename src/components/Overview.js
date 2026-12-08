@@ -1,7 +1,7 @@
 import "../styles/Overview.css";
 import hero from "../asserts/Images/OverView.jpg";
 import md from "../asserts/NTR_profilePic.jpg";
-// import hero from "../assets/Images/OverView.jpg";
+// import hero fromAndhra "../assets/Images/OverView.jpg";
 import { FaBullseye, FaAward, FaShieldAlt } from "react-icons/fa";
 
 export default function Overview() {
@@ -18,7 +18,7 @@ export default function Overview() {
           <h1>Building Trust Since 2010</h1>
 
           <p>
-            SN ENGINEERS is a Andhra Pradesh based company that specializes in Plumbing
+            SN ENGINEERS is a Hyderabad based company that specializes in Plumbing
             and Firefighting services, committed to delivering excellence and exceeding client expectations.
           </p>
 
@@ -29,7 +29,7 @@ export default function Overview() {
             </div>
 
             <div>
-              <h2>14+</h2>
+              <h2>15+</h2>
               <span>Years Experience</span>
             </div>
 

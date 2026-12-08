@@ -4,8 +4,8 @@ import {
   Building2,
   Flame,
   HardHat,
-  ClipboardList,
-  Wrench,
+  // ClipboardList,
+  // Wrench,
   Landmark,
   CheckCircle2
 } from "lucide-react";
@@ -22,8 +22,8 @@ import "../styles/Services.css";
 import pheImage from "../asserts/Images/PlumbingHealthEngineering.jpg";
 import fireImage from "../asserts/Images/FireFightingSystems.jpg";
 import turnkeyImage from "../asserts/Images/TurnketContract.jpg";
-import projectImage from "../asserts/Images/Management.jpg";
-import maintenanceImage from "../asserts/Images/Maintenance.jpg";
+// import projectImage from "../asserts/Images/Management.jpg";
+// import maintenanceImage from "../asserts/Images/Maintenance.jpg";
 import premisesImage from "../asserts/Images/PremisesWeServe.jpg";
 const services = [
   {
@@ -62,40 +62,40 @@ const services = [
     icon: HardHat,
     points: [
       "Complete Project Management",
-      "MEP Coordination & Execution",
+      "Plumbing Coordination & Execution",
       "Quality Control & Testing",
       "Cost & Material Management",
       "Time-Based Approvals"
     ]
   },
-  {
-    title: "Project Management",
-    description:
-      "Professional project management services focused on successful delivery.",
-    image: projectImage,
-    icon: ClipboardList,
-    points: [
-      "Site Supervision",
-      "Procurement & Scheduling",
-      "Manpower Management",
-      "Task Coordination & Monitoring",
-      "Trade Coordination & Reporting"
-    ]
-  },
-  {
-    title: "Maintenance Services",
-    description:
-      "Reliable maintenance and repair services for building infrastructure.",
-    image: maintenanceImage,
-    icon: Wrench,
-    points: [
-      "Annual Maintenance Contracts (AMC)",
-      "Plumbing Maintenance",
-      "Electrical & HVAC Services",
-      "Emergency Repairs",
-      "Preventive Inspection"
-    ]
-  },
+  // {
+  //   title: "Project Management",
+  //   description:
+  //     "Professional project management services focused on successful delivery.",
+  //   image: projectImage,
+  //   icon: ClipboardList,
+  //   points: [
+  //     "Site Supervision",
+  //     "Procurement & Scheduling",
+  //     "Manpower Management",
+  //     "Task Coordination & Monitoring",
+  //     "Trade Coordination & Reporting"
+  //   ]
+  // },
+  // {
+  //   title: "Maintenance Services",
+  //   description:
+  //     "Reliable maintenance and repair services for building infrastructure.",
+  //   image: maintenanceImage,
+  //   icon: Wrench,
+  //   points: [
+  //     "Annual Maintenance Contracts (AMC)",
+  //     "Plumbing Maintenance",
+  //     "Electrical & HVAC Services",
+  //     "Emergency Repairs",
+  //     "Preventive Inspection"
+  //   ]
+  // },
   {
     title: "Premises We Serve",
     description:

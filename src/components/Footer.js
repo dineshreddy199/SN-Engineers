@@ -88,7 +88,7 @@ const Footer = () => {
 
             <li>
               <FaMapMarkerAlt className="icon" />
-              Hyderabad & Tirupati
+              Hyderabad
             </li>
 
           </ul>
