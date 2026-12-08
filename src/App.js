@@ -50,7 +50,7 @@ import WorkForcePage from "./components/WorkForcePage";
 import CompletedProjects from "./components/CompletedProjects";
 import OngoingProjects from "./components/OngoingProjects";
 import ClientsPage from "./components/ClientsPage";
-import Contact from "./components/Contact";
+import Contact from "./external/ContactUs.js";
 
 function App() {
   return (

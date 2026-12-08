@@ -1,0 +1,31 @@
+.google-form-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 30px auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.google-form-container iframe {
+  width: 100%;
+  min-height: 1100px;
+  border: none;
+  display: block;
+}
+
+.google-form-fallback {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.google-form-fallback a {
+  color: #e87524;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .google-form-container iframe {
+    min-height: 1300px;
+  }
+}

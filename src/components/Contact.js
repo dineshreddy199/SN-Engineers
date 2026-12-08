@@ -200,10 +200,8 @@ function Contact() {
                 Tirupati, Andhra Pradesh
               </p>
             </div> */}
-
-          </div> 
+        </div> 
         </section>
-
         {/* ================= CONTACT FORM ================= */}
         <section className="message-section">
           <div className="message-heading">
