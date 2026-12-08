@@ -2,6 +2,9 @@
 import React, { useState } from "react";
 import "../styles/Contact.css";
 
+const GOOGLE_FORM_ACTION =
+  "https://docs.google.com/forms/d/e/1FAIpQLSfKvTSjllCcsr8_5c-gQLZ7MqcfMq9oVgLxEMJEDRSTf5bfWw/formResponse";
+
 const services = [
   "Plumbing Works",
   "Fire Fighting Systems",
@@ -10,26 +13,30 @@ const services = [
   "Other",
 ];
 
-function Contact() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    company: "",
-    service: "",
-    message: "",
-  });
+const initialFormData = {
+  name: "",
+  email: "",
+  phone: "",
+  company: "",
+  service: "",
+  message: "",
+};
 
+function Contact() {
+  const [formData, setFormData] = useState(initialFormData);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
+    const field = e.target.dataset.field;
+
+    setFormData((previous) => ({
+      ...previous,
+      [field]: e.target.value,
+    }));
   };
 
-  const handleSubmit = () => {
+  const handleSubmit = (e) => {
+    if (!e.currentTarget.checkValidity()) return;
     setIsSubmitting(true);
   };
 
@@ -37,23 +44,14 @@ function Contact() {
     if (!isSubmitting) return;
 
     setIsSubmitting(false);
+    setFormData(initialFormData);
 
     alert("Thank you! Your enquiry has been submitted.");
-
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      company: "",
-      service: "",
-      message: "",
-    });
   };
 
   return (
     <div className="app">
       <main>
-
         {/* CONTACT HERO */}
         <section id="contact" className="contact-hero">
           <div className="contact-hero-inner">
@@ -96,7 +94,6 @@ function Contact() {
                   />
                 </svg>
               </div>
-
               <h3>Phone</h3>
               <p>
                 +91 9393392655
@@ -116,17 +113,10 @@ function Contact() {
                   stroke="currentColor"
                   strokeWidth="2"
                 >
-                  <rect
-                    x="3"
-                    y="5"
-                    width="18"
-                    height="14"
-                    rx="2"
-                  />
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
                   <path d="M3 7l9 6 9-6" />
                 </svg>
               </div>
-
               <h3>Email</h3>
               <p>snengineers777@gmail.com</p>
               <span>We reply within 24 hours</span>
@@ -150,7 +140,6 @@ function Contact() {
                   <circle cx="12" cy="10" r="2.5" />
                 </svg>
               </div>
-
               <h3>Telangana Office</h3>
               <p>
                 Flat no 401, Solitaire Nest,
@@ -166,7 +155,6 @@ function Contact() {
 
         {/* CONTACT FORM */}
         <section className="message-section">
-
           <div className="message-heading">
             <h2>Send Us a Message</h2>
             <p>
@@ -176,22 +164,20 @@ function Contact() {
 
           <form
             className="contact-form"
-            action="https://docs.google.com/forms/d/e/1FAIpQLSfKvTSjllCcsr8_5c-gQLZ7MqcfMq9oVgLxEMJEDRSTf5bfWw/viewform?usp=header"
+            action={GOOGLE_FORM_ACTION}
             method="POST"
             target="google-form-response"
             onSubmit={handleSubmit}
           >
-
             <div className="form-row">
-
               <div className="form-group">
                 <label htmlFor="name">
                   Full Name <span>*</span>
                 </label>
-
                 <input
                   id="name"
-                  name="name"
+                  name="entry.1779352328"
+                  data-field="name"
                   type="text"
                   placeholder="Enter your name"
                   value={formData.name}
@@ -204,10 +190,10 @@ function Contact() {
                 <label htmlFor="email">
                   Email Address <span>*</span>
                 </label>
-
                 <input
                   id="email"
-                  name="email"
+                  name="entry.382764920"
+                  data-field="email"
                   type="email"
                   placeholder="your.email@example.com"
                   value={formData.email}
@@ -215,19 +201,17 @@ function Contact() {
                   required
                 />
               </div>
-
             </div>
 
             <div className="form-row">
-
               <div className="form-group">
                 <label htmlFor="phone">
                   Phone Number <span>*</span>
                 </label>
-
                 <input
                   id="phone"
-                  name="phone"
+                  name="entry.1799975367"
+                  data-field="phone"
                   type="tel"
                   placeholder="+91 XXX XXX XXXX"
                   value={formData.phone}
@@ -240,33 +224,31 @@ function Contact() {
                 <label htmlFor="company">
                   Company / Organization
                 </label>
-
                 <input
                   id="company"
-                  name="company"
+                  name="entry.500354966"
+                  data-field="company"
                   type="text"
                   placeholder="Your company name"
                   value={formData.company}
                   onChange={handleChange}
                 />
               </div>
-
             </div>
 
             <div className="form-group full-width">
               <label htmlFor="service">
                 Service of Interest <span>*</span>
               </label>
-
               <select
                 id="service"
-                name="service"
+                name="entry.105397639"
+                data-field="service"
                 value={formData.service}
                 onChange={handleChange}
                 required
               >
                 <option value="">Select a service</option>
-
                 {services.map((service) => (
                   <option key={service} value={service}>
                     {service}
@@ -279,10 +261,10 @@ function Contact() {
               <label htmlFor="message">
                 Message <span>*</span>
               </label>
-
               <textarea
                 id="message"
-                name="message"
+                name="entry.548136668"
+                data-field="message"
                 rows="7"
                 placeholder="Tell us about your project requirements..."
                 value={formData.message}
@@ -307,22 +289,17 @@ function Contact() {
                 <path d="M22 2L11 13" />
                 <path d="M22 2L15 22L11 13L2 9L22 2Z" />
               </svg>
-
               {isSubmitting ? "Sending..." : "Send Message"}
             </button>
-
           </form>
 
-          {/* HIDDEN GOOGLE FORMS SUBMISSION FRAME */}
           <iframe
             name="google-form-response"
-            title="Google Forms submission"
+            title="Google Forms response"
             style={{ display: "none" }}
             onLoad={handleGoogleFormResponse}
           />
-
         </section>
-
       </main>
     </div>
   );
